@@ -1,0 +1,7 @@
+{
+  "name": "FlashCard Riddles AI",
+  "description": "An interactive flashcard app with AI-powered hints, images, and text-to-speech for fruit and vegetable riddles.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
